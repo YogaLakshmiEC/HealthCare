@@ -1,0 +1,43 @@
+{
+  "hemoglobin": {
+    "test_name": "Hemoglobin",
+    "unit": "g/dL",
+    "categories": {
+      "Newborn": {"min": 14.0, "max": 24.0},
+      "Child": {"min": 11.5, "max": 15.5},
+      "Adolescent": {"min": 12.0, "max": 16.0},
+      "Adult Male": {"min": 13.5, "max": 17.5},
+      "Adult Female": {"min": 12.0, "max": 15.5},
+      "Pregnant Female": {"min": 11.0, "max": 14.0}
+    }
+  },
+  "glucose": {
+    "test_name": "Glucose",
+    "unit": "mg/dL",
+    "categories": {
+      "Fasting": {
+        "Newborn": {"min": 70.0, "max": 100.0},
+        "Child": {"min": 70.0, "max": 100.0},
+        "Adolescent": {"min": 70.0, "max": 99.0},
+        "Adult Male": {"min": 70.0, "max": 99.0},
+        "Adult Female": {"min": 70.0, "max": 99.0},
+        "Pregnant Female": {"min": 70.0, "max": 95.0}
+      },
+      "Random": {
+        "default": {"min": 0.0, "max": 139.9}
+      },
+      "Post Meal": {
+        "default": {"min": 0.0, "max": 139.9}
+      }
+    }
+  },
+  "cholesterol": {
+    "test_name": "Total Cholesterol",
+    "unit": "mg/dL",
+    "categories": {
+      "Newborn": {"min": 0.0, "max": 169.9},
+      "Child": {"min": 0.0, "max": 169.9},
+      "default": {"min": 0.0, "max": 199.9}
+    }
+  }
+}

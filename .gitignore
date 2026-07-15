@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+node_modules/
+dist/
+*.db
+app/ml/model.pkl
+frontend/node_modules/
+frontend/dist/

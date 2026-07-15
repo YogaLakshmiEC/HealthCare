@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+mysql-connector-python
+email-validator
+scikit-learn
+numpy
+joblib
+streamlit
+requests
+httpx
+pytest
